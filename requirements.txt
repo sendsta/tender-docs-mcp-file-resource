@@ -1,0 +1,7 @@
+fastmcp
+pdfplumber
+python-docx
+pymupdf
+pytesseract
+Pillow
+python-dateutil
